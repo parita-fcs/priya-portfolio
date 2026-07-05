@@ -185,10 +185,9 @@ function PhoneSlider({
                 if (i === 0) prev();
                 if (i === 2) next();
               }}
+              className={`phone-frame-slider ${isCenter ? "center-phone" : "side-phone"}`}
               style={{
                 position: "relative",
-                width: isCenter ? "170px" : "130px",
-                height: isCenter ? "360px" : "280px",
                 borderRadius: "24px",
                 border: isCenter
                   ? `2px solid ${accentColor}80`
@@ -289,6 +288,26 @@ function PhoneSlider({
           />
         ))}
       </div>
+
+      <style jsx>{`
+        .phone-frame-slider {
+          width: 130px;
+          height: 280px;
+        }
+        .phone-frame-slider.center-phone {
+          width: 170px;
+          height: 360px;
+        }
+        @media (max-width: 500px) {
+          .phone-frame-slider.side-phone {
+            display: none !important;
+          }
+          .phone-frame-slider.center-phone {
+            width: 220px !important;
+            height: 460px !important;
+          }
+        }
+      `}</style>
     </div>
   );
 }
