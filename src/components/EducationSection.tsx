@@ -63,10 +63,10 @@ const certifications = [
     color: "#ec4899",
   },
   {
-    title: "Git & GitHub Bootcamp",
+    title: "Git Version Control Bootcamp",
     issuer: "Udemy",
     year: "2022",
-    icon: "🐙",
+    icon: "🔧",
     color: "#22c55e",
   },
 ];
@@ -85,7 +85,7 @@ const achievements = [
   {
     icon: "🚀",
     title: "Open Source Contributor",
-    desc: "Contributed to Flutter community packages with 50+ GitHub stars",
+    desc: "Contributed to Flutter community packages with active users & community downloads",
   },
   {
     icon: "📚",

@@ -118,7 +118,6 @@ export default function Footer() {
             >
               {[
                 { emoji: "💼", href: "https://linkedin.com", label: "LinkedIn" },
-                { emoji: "🐙", href: "https://github.com", label: "GitHub" },
                 { emoji: "📧", href: "mailto:priyapatel@gmail.com", label: "Email" },
               ].map((s) => (
                 <a

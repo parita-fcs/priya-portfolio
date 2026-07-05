@@ -42,7 +42,7 @@ const skills = [
     color: "#06b6d4",
     items: [
       { name: "Figma", level: 80 },
-      { name: "Git & GitHub", level: 85 },
+      { name: "Git & Version Control", level: 85 },
       { name: "Android Studio", level: 88 },
       { name: "Postman", level: 80 },
     ],
@@ -54,7 +54,7 @@ const allTechBadges = [
   "Firebase Storage", "FCM Push Notifications", "Provider",
   "BLoC / Cubit", "GetX", "Riverpod", "REST API", "HTTP Package",
   "Dio", "SQLite", "Hive", "Shared Preferences", "Deep Linking",
-  "Google Maps SDK", "Payment Gateway", "Git", "GitHub", "Figma",
+  "Google Maps SDK", "Payment Gateway", "Git", "Figma",
   "Android Studio", "VS Code", "Postman", "Google Play Store", "App Store",
 ];
 

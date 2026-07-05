@@ -173,12 +173,6 @@ export default function HeroSection() {
                   emoji: "💼",
                 },
                 {
-                  icon: "gh",
-                  href: "https://github.com",
-                  label: "GitHub",
-                  emoji: "🐙",
-                },
-                {
                   icon: "em",
                   href: "mailto:priyapatel@gmail.com",
                   label: "Email",

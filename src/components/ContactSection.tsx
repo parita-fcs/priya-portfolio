@@ -46,13 +46,6 @@ export default function ContactSection() {
       color: "#0077b5",
     },
     {
-      icon: "🐙",
-      label: "GitHub",
-      value: "github.com/priyapatel",
-      href: "https://github.com",
-      color: "#6e40c9",
-    },
-    {
       icon: "📍",
       label: "Location",
       value: "Ahmedabad, Gujarat, India",
