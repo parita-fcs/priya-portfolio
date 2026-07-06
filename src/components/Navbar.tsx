@@ -56,7 +56,7 @@ export default function Navbar() {
               </a>
             ))}
             <a
-              href="mailto:priyapatel@gmail.com"
+              href="mailto:patelpriya.cse@gmail.com"
               className="btn-primary"
               style={{ padding: "10px 20px", fontSize: "13px", borderRadius: "10px" }}
             >

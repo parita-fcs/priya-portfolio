@@ -92,11 +92,11 @@ export default function AboutSection() {
                   lineHeight: 1.7,
                 }}
               >
-                📍 Ahmedabad, Gujarat, India
+                📍 Bharuch, Gujarat, India
                 <br />
-                🎓 B.E. Computer Engineering — GTU (2023)
+                🎓 B.E. Computer Engineering — GTU (2024)
                 <br />
-                💌 priyapatel@gmail.com
+                💌 patelpriya.cse@gmail.com
               </p>
 
               {/* What I love */}
@@ -204,7 +204,7 @@ export default function AboutSection() {
               }}
             >
               Hi! I&apos;m <strong style={{ color: "var(--text-primary)" }}>Priya Patel</strong>, a
-              dedicated Flutter & Mobile App Developer based in Ahmedabad, India.
+              dedicated Flutter & Mobile App Developer based in Bharuch, India.
               I specialize in crafting pixel-perfect, high-performance cross-platform
               applications using Flutter and Dart.
             </p>

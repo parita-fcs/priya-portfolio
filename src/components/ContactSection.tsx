@@ -20,7 +20,7 @@ export default function ContactSection() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     // Create mailto link
-    const mailtoLink = `mailto:priyapatel@gmail.com?subject=${encodeURIComponent(
+    const mailtoLink = `mailto:patelpriya.cse@gmail.com?subject=${encodeURIComponent(
       formData.subject || "Portfolio Inquiry"
     )}&body=${encodeURIComponent(
       `Hi Priya,\n\nName: ${formData.name}\nEmail: ${formData.email}\n\n${formData.message}`
@@ -34,8 +34,8 @@ export default function ContactSection() {
     {
       icon: "📧",
       label: "Email",
-      value: "priyapatel@gmail.com",
-      href: "mailto:priyapatel@gmail.com",
+      value: "patelpriya.cse@gmail.com",
+      href: "mailto:patelpriya.cse@gmail.com",
       color: "#7c3aed",
     },
     {
@@ -48,7 +48,7 @@ export default function ContactSection() {
     {
       icon: "📍",
       label: "Location",
-      value: "Ahmedabad, Gujarat, India",
+      value: "Bharuch, Gujarat, India",
       href: null,
       color: "#ec4899",
     },

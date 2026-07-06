@@ -51,21 +51,24 @@ export default function HeroSection() {
       <div className="container" style={{ position: "relative", zIndex: 1 }}>
         <div
           style={{
-            display: "grid",
-            gridTemplateColumns: "1fr auto",
-            gap: "60px",
+            display: "flex",
+            flexDirection: "column",
             alignItems: "center",
+            textAlign: "center",
+            justifyContent: "center",
+            maxWidth: "800px",
+            margin: "0 auto",
           }}
           className="hero-grid"
         >
           {/* Left Content */}
-          <div>
             {/* Subtle role indicator - no badge text */}
             <div
               className="animate-fadeInUp"
               style={{
                 display: "flex",
                 alignItems: "center",
+                justifyContent: "center",
                 gap: "6px",
                 marginBottom: "24px",
               }}
@@ -95,10 +98,10 @@ export default function HeroSection() {
                 lineHeight: 1.1,
                 letterSpacing: "-0.03em",
                 marginBottom: "12px",
+                textAlign: "center",
               }}
             >
-              Hi, I&apos;m{" "}
-              <span className="gradient-text">Priya Patel</span>
+              Hi, I&apos;m <span className="gradient-text">Priya Patel</span>
             </h1>
 
             {/* Typewriter */}
@@ -112,6 +115,7 @@ export default function HeroSection() {
                 minHeight: "2em",
                 display: "flex",
                 alignItems: "center",
+                justifyContent: "center",
                 gap: "8px",
               }}
             >
@@ -127,8 +131,9 @@ export default function HeroSection() {
                 fontSize: "16px",
                 color: "var(--text-secondary)",
                 lineHeight: 1.8,
-                maxWidth: "560px",
-                marginBottom: "40px",
+                maxWidth: "600px",
+                margin: "0 auto 40px",
+                textAlign: "center",
               }}
             >
               Passionate Flutter developer crafting beautiful, high-performance
@@ -140,7 +145,7 @@ export default function HeroSection() {
             {/* CTA Buttons */}
             <div
               className="animate-fadeInUp delay-400"
-              style={{ display: "flex", gap: "16px", flexWrap: "wrap" }}
+              style={{ display: "flex", gap: "16px", flexWrap: "wrap", justifyContent: "center" }}
             >
               <a href="#projects" className="btn-primary">
                 <span>🚀 View My Work</span>
@@ -158,10 +163,15 @@ export default function HeroSection() {
                 gap: "12px",
                 marginTop: "40px",
                 alignItems: "center",
+                justifyContent: "center",
               }}
             >
               <span
-                style={{ fontSize: "13px", color: "var(--text-muted)", marginRight: "4px" }}
+                style={{
+                  fontSize: "13px",
+                  color: "var(--text-muted)",
+                  marginRight: "4px",
+                }}
               >
                 Connect:
               </span>
@@ -171,12 +181,6 @@ export default function HeroSection() {
                   href: "https://linkedin.com",
                   label: "LinkedIn",
                   emoji: "💼",
-                },
-                {
-                  icon: "em",
-                  href: "mailto:priyapatel@gmail.com",
-                  label: "Email",
-                  emoji: "📧",
                 },
               ].map((social) => (
                 <a
@@ -196,149 +200,6 @@ export default function HeroSection() {
                 </a>
               ))}
             </div>
-          </div>
-
-          {/* Right — Profile Card */}
-          <div
-            className="animate-scaleIn delay-300 profile-card-wrapper"
-            style={{ display: "flex", justifyContent: "center" }}
-          >
-            <div className="profile-card">
-              {/* Gradient border ring */}
-              <div
-                style={{
-                  position: "absolute",
-                  inset: "-1px",
-                  borderRadius: "25px",
-                  background:
-                    "linear-gradient(135deg, rgba(124,58,237,0.5), rgba(236,72,153,0.3), rgba(6,182,212,0.3))",
-                  zIndex: -1,
-                }}
-              />
-
-              <div
-                style={{
-                  padding: "36px 28px",
-                  textAlign: "center",
-                  position: "relative",
-                  zIndex: 1,
-                }}
-              >
-                {/* Profile Avatar */}
-                <div
-                  style={{
-                    width: "140px",
-                    height: "140px",
-                    borderRadius: "50%",
-                    background:
-                      "linear-gradient(135deg, #7c3aed, #ec4899, #06b6d4)",
-                    padding: "3px",
-                    margin: "0 auto 20px",
-                  }}
-                >
-                  <div
-                    style={{
-                      width: "100%",
-                      height: "100%",
-                      borderRadius: "50%",
-                      background:
-                        "linear-gradient(135deg, #1e1b4b 0%, #312e81 50%, #1e1b4b 100%)",
-                      display: "flex",
-                      alignItems: "center",
-                      justifyContent: "center",
-                      fontSize: "56px",
-                      border: "3px solid #0a0a0f",
-                    }}
-                  >
-                    👩‍💻
-                  </div>
-                </div>
-
-                <h3
-                  style={{
-                    fontFamily: "var(--font-outfit)",
-                    fontSize: "22px",
-                    fontWeight: 800,
-                    color: "var(--text-primary)",
-                    marginBottom: "4px",
-                  }}
-                >
-                  Priya Patel
-                </h3>
-                <p
-                  style={{
-                    fontSize: "13px",
-                    color: "#a78bfa",
-                    fontWeight: 600,
-                    marginBottom: "20px",
-                  }}
-                >
-                  Flutter Developer
-                </p>
-
-                {/* Stats row */}
-                <div
-                  style={{
-                    display: "grid",
-                    gridTemplateColumns: "1fr 1fr",
-                    gap: "12px",
-                    marginBottom: "20px",
-                  }}
-                >
-                  {[
-                    { num: "2+", label: "Years Exp" },
-                    { num: "10+", label: "Projects" },
-                    { num: "5+", label: "Apps Built" },
-                    { num: "100%", label: "Dedicated" },
-                  ].map((stat) => (
-                    <div
-                      key={stat.label}
-                      style={{
-                        padding: "12px 8px",
-                        background: "rgba(255,255,255,0.04)",
-                        borderRadius: "10px",
-                        border: "1px solid rgba(255,255,255,0.06)",
-                      }}
-                    >
-                      <div
-                        style={{
-                          fontFamily: "var(--font-outfit)",
-                          fontSize: "20px",
-                          fontWeight: 800,
-                          background:
-                            "linear-gradient(135deg, #7c3aed, #ec4899)",
-                          WebkitBackgroundClip: "text",
-                          WebkitTextFillColor: "transparent",
-                          backgroundClip: "text",
-                        }}
-                      >
-                        {stat.num}
-                      </div>
-                      <div
-                        style={{
-                          fontSize: "10px",
-                          color: "var(--text-muted)",
-                          fontWeight: 500,
-                        }}
-                      >
-                        {stat.label}
-                      </div>
-                    </div>
-                  ))}
-                </div>
-
-                {/* Decorative bottom bar */}
-                <div
-                  style={{
-                    height: "3px",
-                    borderRadius: "2px",
-                    background: "linear-gradient(90deg, #7c3aed, #ec4899, #06b6d4)",
-                    marginTop: "4px",
-                  }}
-                />
-              </div>
-            </div>
-          </div>
         </div>
       </div>
 
@@ -357,7 +218,13 @@ export default function HeroSection() {
           opacity: 0,
         }}
       >
-        <span style={{ fontSize: "11px", color: "var(--text-muted)", letterSpacing: "0.1em" }}>
+        <span
+          style={{
+            fontSize: "11px",
+            color: "var(--text-muted)",
+            letterSpacing: "0.1em",
+          }}
+        >
           SCROLL DOWN
         </span>
         <div
@@ -385,20 +252,22 @@ export default function HeroSection() {
 
       <style jsx>{`
         @keyframes pulse {
-          0%, 100% { opacity: 1; }
-          50% { opacity: 0.5; }
+          0%,
+          100% {
+            opacity: 1;
+          }
+          50% {
+            opacity: 0.5;
+          }
         }
         @keyframes scrollDot {
-          0% { transform: translateY(0); opacity: 1; }
-          100% { transform: translateY(12px); opacity: 0; }
-        }
-        @media (max-width: 768px) {
-          .hero-grid {
-            grid-template-columns: 1fr !important;
-            text-align: center;
+          0% {
+            transform: translateY(0);
+            opacity: 1;
           }
-          .profile-card-wrapper {
-            order: -1;
+          100% {
+            transform: translateY(12px);
+            opacity: 0;
           }
         }
       `}</style>

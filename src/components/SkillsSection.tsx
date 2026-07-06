@@ -19,7 +19,6 @@ const skills = [
     color: "#ec4899",
     items: [
       { name: "Provider", level: 88 },
-      { name: "Bloc / Cubit", level: 85 },
       { name: "GetX", level: 82 },
       { name: "Riverpod", level: 72 },
     ],
@@ -30,8 +29,6 @@ const skills = [
     color: "#f59e0b",
     items: [
       { name: "Firebase Auth", level: 90 },
-      { name: "Cloud Firestore", level: 88 },
-      { name: "Firebase Storage", level: 85 },
       { name: "REST API Integration", level: 87 },
       { name: "Push Notifications", level: 80 },
     ],
@@ -44,18 +41,17 @@ const skills = [
       { name: "Figma", level: 80 },
       { name: "Git & Version Control", level: 85 },
       { name: "Android Studio", level: 88 },
-      { name: "Postman", level: 80 },
     ],
   },
 ];
 
 const allTechBadges = [
-  "Flutter", "Dart", "Firebase Auth", "Cloud Firestore",
-  "Firebase Storage", "FCM Push Notifications", "Provider",
-  "BLoC / Cubit", "GetX", "Riverpod", "REST API", "HTTP Package",
-  "Dio", "SQLite", "Hive", "Shared Preferences", "Deep Linking",
+  "Flutter", "Dart", "Firebase Auth",
+  "FCM Push Notifications", "Provider",
+  "GetX", "Riverpod", "REST API",
+  "Dio", "Shared Preferences", "Deep Linking",
   "Google Maps SDK", "Payment Gateway", "Git", "Figma",
-  "Android Studio", "VS Code", "Postman", "Google Play Store", "App Store",
+  "Android Studio", "VS Code", "Google Play Store", "App Store",
 ];
 
 export default function SkillsSection() {

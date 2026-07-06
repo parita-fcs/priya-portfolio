@@ -56,7 +56,7 @@ export default function Footer() {
               }}
             >
               Flutter & Mobile Developer crafting beautiful, high-performance
-              cross-platform apps from Ahmedabad, India. 🇮🇳
+              cross-platform apps from Bharuch, India. 🇮🇳
             </p>
           </div>
 
@@ -118,7 +118,7 @@ export default function Footer() {
             >
               {[
                 { emoji: "💼", href: "https://linkedin.com", label: "LinkedIn" },
-                { emoji: "📧", href: "mailto:priyapatel@gmail.com", label: "Email" },
+                { emoji: "📧", href: "mailto:patelpriya.cse@gmail.com", label: "Email" },
               ].map((s) => (
                 <a
                   key={s.label}
@@ -173,7 +173,7 @@ export default function Footer() {
             <span style={{ color: "#06b6d4" }}>Flutter inspiration</span>.
           </p>
           <p style={{ fontSize: "13px", color: "var(--text-muted)" }}>
-            📍 Ahmedabad, Gujarat, India
+            📍 Bharuch, Gujarat, India
           </p>
         </div>
       </div>

@@ -9,9 +9,9 @@ import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
 
 const techTicker = [
-  "Flutter", "Dart", "Firebase", "BLoC", "Provider", "GetX",
+  "Flutter", "Dart", "Firebase", "Provider", "GetX",
   "REST API", "Android", "iOS", "Material Design", "Riverpod",
-  "SQLite", "Git", "Figma", "Hive", "Clean Architecture",
+  "Git", "Figma", "Clean Architecture",
 ];
 
 export default function Home() {
